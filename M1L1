@@ -1,0 +1,17 @@
+print("ketik apapun kata yang ingin kamu ketahui!")
+
+meme_dict = {
+            "CRINGE": "Sesuatu yang sangat aneh atau memalukan",
+            "LOL": "Tanggapan umum terhadap sesuatu yang lucu",
+            "AGGRO": "Untuk menjadi agresif/marah",
+            "CREEPY": "Menakutkan, tidak menyenangkan",
+            "ROFL": "Tanggapan terhadap lelucon",
+            } 
+
+for i in range(5):
+    word = input("Ketik kata yang tidak Kamu mengerti (gunakan huruf kapital semua!): ")
+
+    if word in meme_dict.keys():
+        print('penjelasan:', meme_dict[word])
+    else:
+        print('maaf kata itu tidak ada')
